@@ -1,66 +1,30 @@
-# Selamlar, Ben Abdülkadir Balcı 
+# Merhaba, ben Abdülkadir Balcı 👋
 
-Buradasın çünkü ya koduma denk geldin ya da işveren olarak profilimi inceleme kararı aldın. İki durumda da hoş geldin.
+**IT Destek Teknisyeni & Yazılım Geliştirici** · İstanbul
 
-Ben, **Karadeniz Teknik Üniversitesi Bilgisayar Programcılığı** ön lisans mezunu, sürekli öğrenmeye ve kendini geliştirmeye çalışan bir yazılım geliştiriciyim. Sadece kod yazmakla yetinmiyorum; yeni teknolojiler öğrenerek ve projeler geliştirerek öğrenmeye odaklanıyorum.
+Medipol Sağlık Grubu'nda IT saha destek teknisyeni olarak çalışıyorum: son kullanıcı desteği, donanım ve ağ sorunları günlük işim. İşin dışında C#/.NET ve Flutter ile uçtan uca uygulamalar geliştiriyorum. Karadeniz Teknik Üniversitesi Bilgisayar Programcılığı mezunuyum.
 
----
+## 📦 Öne çıkan projeler
 
-## 🛠️ Şu Anki Uğraşlarım
+| Proje | Ne yapar? | Teknolojiler |
+|---|---|---|
+| [**FootyLore**](https://footylore.web.app) ⭐ | Her gün yeni futbol bulmacaları sunan mobil oyun (Kesişim, Bonservis, Izgara, Bingo, Top 10, Kariyer). Celal Usta ile birlikte geliştiriyoruz, mağazalara çıkmaya hazırlanıyor | Flutter, ASP.NET Core, Supabase, Python |
+| [**Neo Card**](https://github.com/BalciAbdulkadir/Neo_Card) | NFC çipli fiziksel kartviziti dinamik bir dijital profile bağlayan uygulama | Flutter, Riverpod, Supabase, NFC |
+| [**Kashf OSINT**](https://github.com/BalciAbdulkadir/kashf_osint) | IP, alan adı ve sızıntı sorgularını mobile taşıyan açık kaynak istihbarat aracı | Flutter, REST API'ler, CI |
+| [**Güvenli Ödeme Sistemi**](https://github.com/BalciAbdulkadir/Security_Payment_System) | Alıcı onay verene kadar parayı havuzda tutan escrow altyapısı, rol bazlı yönetim | ASP.NET Core, EF Core, xUnit |
+| [**Teklif Sepeti**](https://github.com/BalciAbdulkadir/Teklif_Sepeti) | Serbest çalışanlar ve KOBİ'ler için PDF fiyat teklifi hazırlayan web uygulaması | ASP.NET Core, SQLite, JavaScript |
+| [**Kişisel site**](https://abdulkadirbalci.com) | Portfolyo ve iletişim sayfam | React, TypeScript, Tailwind |
 
-* **Dil & Platform:** **Flutter & Dart** ile özellikle android alanında projeler geliştiriyorum.  **C#** ve **.NET (ASP.NET Core, Entity Framework Core)**  ile de haşır neşirim. Özellikle web'in arka yüzünde, verinin mantıkla buluştuğu o karmaşık ama tatmin edici dünyada geziniyorum.
-* **Güncel Projem:** Şu sıralar **"Neo Card"** adında bir NFC Kartvizit uygulaması üzerinde çalışıyorum. (Bu repo'yu inceleyebilirsin: [Neo_Card](https://github.com/BalciAbdulkadir/Neo_Card))
-* **Teori & Pratik Dengesi:** Kod yazmak kadar, o kodun altında yatan prensipleri, mimari desenleri ve "neden bu yol daha iyi?" sorusunun cevabını da önemsiyorum.
+## 🛠️ Kullandıklarım
 
----
+**Yazılım:** C# · .NET · Flutter · Dart · Supabase · PostgreSQL · SQLite · Python · Git
 
-Benim için yazılım geliştirme, sadece talimatları koda dökmek değil. Sürekli onaylanmak yerine, zorlanmayı, eleştirilmeyi, fikirlerimin temeline inilmesini tercih ederim. Eğer bir kodumda, bir yaklaşımımda zayıflık, bir çelişki görüyorsan, yüzüme vurmaktan çekinme. Ancak bu şekilde kendimi ve işimi geliştirebilirim.
+**IT destek:** son kullanıcı desteği, donanım kurulum ve arıza giderme, ağ sorunları
 
+## 📫 İletişim
 
-## 📫 Bana Ulaş
-
-* **GitHub:** Profilimdesin zaten. Issues veya Discussions üzerinden yazabilirsin.
-* **LinkedIn:** [linkedin.com/in/abdülkadir-balcı](https://www.linkedin.com/in/abdülkadir-balcı)
-* **E-posta:** balcidev@outlook.com
-
-
-
-"Show me the code" diyorsan, repolarıma göz at.
-
---------
-#ENG
-
-Greetings, I'm Abdülkadir Balcı 👋
-
-You are here because you either stumbled upon my code or decided to review my profile as a potential employer. In both cases, welcome.
-
-I am a Computer Programming graduate from Karadeniz Technical University, a software developer dedicated to continuous learning and self-improvement. I don't just write code; I focus on learning by exploring new technologies and building real-world projects.
+[LinkedIn](https://www.linkedin.com/in/abdulkadir-balci) · [balcidev@outlook.com](mailto:balcidev@outlook.com) · [abdulkadirbalci.com](https://abdulkadirbalci.com)
 
 ---
 
-🛠️ Current Focus & Skills
-
-Languages & Platforms: I develop Android-focused projects using Flutter & Dart. I am also proficient in C# and .NET (ASP.NET Core, Entity Framework Core), navigating the complex yet satisfying world of backend development where data meets logic.
-
-Ongoing Projects:
-
-Neo Card: An NFC-based digital business card application. (Check it out: [Neo_Card](https://github.com/BalciAbdulkadir/Neo_Card))
-
-
-Theory & Practice: I value the principles and architectural patterns behind the code as much as the code itself. I am always searching for the answer to "Why is this approach better?" 
-
----
-
-For me, software development is more than just turning instructions into syntax. Instead of constant validation, I prefer to be challenged and criticized. If you spot a weakness, a contradiction, or a flaw in my code or approach, do not hesitate to call it out. That is the only way I can truly improve myself and my craft.
-
----
-
-📫 Reach Me
-
-GitHub: You are already here. Feel free to use Issues or Discussions.
-
-LinkedIn: [linkedin.com/in/abdülkadir-balcı](https://www.linkedin.com/in/abdülkadir-balcı)
-
-Email: balcidev@outlook.com
-
-"Show me the code" — Feel free to explore my repositories.
+**EN:** IT field support technician at Medipol Healthcare Group (end-user support, hardware, networking) and a C#/.NET and Flutter developer. Computer Programming graduate of Karadeniz Technical University, based in Istanbul.
